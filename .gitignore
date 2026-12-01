@@ -1,0 +1,5 @@
+.astro/
+.astro-public/
+dist/
+node_modules/
+__pycache__/

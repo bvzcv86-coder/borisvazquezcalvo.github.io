@@ -1,0 +1,52 @@
+---
+import { citation, dateLabel, describe, topicUrl, type Publication } from '../lib/research';
+
+const { paper, context, compact = false } = Astro.props as {
+  paper: Publication; context: string; compact?: boolean;
+};
+const info = describe(paper);
+const citeId = `cite-${context}-${info.reference}`;
+const title = compact ? info.shortTitle : info.title;
+const Heading = compact ? 'h4' : 'h3';
+---
+<article class:list={['astro-paper', { compact }]} data-publication={!compact ? '' : undefined}
+  data-year={!compact ? paper.year : undefined}
+  data-topics={!compact ? JSON.stringify(paper.topics) : undefined}
+  data-access={!compact ? (info.open ? 'open' : 'all') : undefined}
+  data-search={!compact ? [paper.title, paper.authors, paper.venue, paper.doi, ...paper.topics].filter(Boolean).join(' ') : undefined}>
+  <p class="astro-paper-meta">{paper.year} <span aria-hidden="true">·</span> {paper.status || info.type}</p>
+  <Heading><a href={info.url} data-astro-prefetch={paper.page_url ? 'hover' : undefined}>{title}</a></Heading>
+  <p class="astro-paper-authors">{paper.authors}</p>
+  {compact
+    ? info.summary && <p class="astro-paper-summary">{info.summary}</p>
+    : <>
+      {paper.venue && <p class="astro-paper-venue"><em>{paper.venue}</em></p>}
+      {info.doi && <p class="astro-paper-doi"><a href={info.doi}>DOI: {paper.doi}</a></p>}
+      <ul class="astro-topic-tags" aria-label="Topics">
+        {paper.topics.map((topic) => <li><a href={topicUrl(topic)} data-archive-topic={topic}>{topic}</a></li>)}
+      </ul>
+      <p class="astro-paper-citations">
+        {paper.citations !== undefined && <span>Google Scholar: <strong>{paper.citations}</strong> ({dateLabel(paper.citations_updated_at)})</span>}
+        {paper.crossref_citations !== undefined && <span>Crossref: <strong>{paper.crossref_citations}</strong> ({dateLabel(paper.crossref_updated_at)})</span>}
+        {paper.scholar_url && <a href={paper.scholar_url}>Scholar record</a>}
+      </p>
+    </>}
+  <div class="astro-paper-actions">
+    {info.access && <a class="button primary" href={info.access.href} data-astro-reload
+      aria-label={`${info.access.label}: ${title}`}>{info.access.label}</a>}
+    <details class="astro-inline-cite citation-section">
+      <summary class="button" aria-label={`Cite: ${title}`}>Cite</summary>
+      <div class="astro-cite-body">
+        <p>{citation(paper)}</p>
+        <div class="astro-cite-actions">
+          <button type="button" class="button copy-citation" data-citation={citeId} hidden>Copy citation</button>
+          <a class="button" href={`/files/references/${info.reference}.ris`} download aria-label={`Save RIS: ${title}`}>RIS</a>
+          <a class="button" href={`/files/references/${info.reference}.bib`} download aria-label={`Save BibTeX: ${title}`}>BibTeX</a>
+        </div>
+        <p class="copy-status" role="status" aria-live="polite"></p>
+        <label class="citation-fallback" for={citeId} hidden>Select and copy this citation:</label>
+        <textarea class="citation-fallback" id={citeId} readonly hidden>{citation(paper)}</textarea>
+      </div>
+    </details>
+  </div>
+</article>

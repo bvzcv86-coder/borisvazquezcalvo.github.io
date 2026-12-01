@@ -1,0 +1,88 @@
+---
+import { definitions, details, topics, topicUrl } from '../lib/research';
+
+const { path } = Astro.props as { path: string };
+const groups = [
+  { label: 'Topics', links: [
+    ['All research topics', '/topics/'],
+    ['Language teacher education', '/topics/language-teacher-education/'],
+    ['AI and language education', '/topics/ai-language-education/'],
+    ['Digital literacies', '/topics/digital-literacies-language-education/'],
+    ['Informal digital language learning', '/topics/informal-digital-language-learning/'],
+    ['Fandom and language learning', '/topics/fandom-language-learning/'],
+    ['Fan translation', '/topics/fan-translation-language-education/'],
+  ] },
+  { label: 'Projects', links: [
+    ['All projects', '/projects/'], ['Current research agenda', '/projects/#current'],
+    ['DEFINERS and SEGUE', '/projects/#funded'],
+  ] },
+  { label: 'Teaching', links: [
+    ['Teaching and supervision', '/teaching/'], ['Teaching 2026–2027', '/teaching/#courses-2026-2027'],
+    ['Supervision', '/teaching/#supervision'],
+  ] },
+  { label: 'News and resources', links: [
+    ['News', '/news/'], ['Talks and workshops', '/talks/'], ['Upcoming activity', '/talks/#upcoming'],
+    ['Open materials', '/materials/'], ['Fan-Based Learning', '/materials/#oer'],
+    ['AI: friend or foe?', '/materials/#teacher-education'],
+  ] },
+];
+const current = (href: string) => href === path ? 'page' as const : undefined;
+const papersByYear = [...details].sort((a, b) => b.year.localeCompare(a.year));
+---
+<header class="astro-header">
+  <div class="container">
+    <nav aria-label="Main navigation">
+      <a class="logo" href="/" aria-current={current('/')} data-astro-prefetch>Boris Vázquez-Calvo</a>
+      <div class="nav-links">
+        <a href="/#research" data-astro-prefetch>Research</a>
+        <details class="nav-item" data-nav-menu>
+          <summary>Publications</summary>
+          <div class="dropdown-menu publications-menu">
+            <a class="pub-nav-all" href="/publications/" aria-current={current('/publications/')} data-astro-prefetch>All publications</a>
+            <div class="pub-nav-topics" role="group" aria-label="Publications by topic">
+              <p>Browse by topic</p>
+              {topics.map((topic) => <a href={topicUrl(topic)}>{topic}</a>)}
+            </div>
+            {papersByYear.map((paper) => <a href={paper.page_url} aria-current={current(paper.page_url!)}>
+              <span>{definitions.get(paper.scholar_publication_id)!.short_title} <span class="pub-nav-year">({paper.year})</span></span>
+            </a>)}
+          </div>
+        </details>
+        {groups.map((group) => <details class="nav-item" data-nav-menu>
+          <summary>{group.label}</summary>
+          <div class="dropdown-menu">
+            {group.links.map(([label, href]) => <a href={href} aria-current={current(href)}>{label}</a>)}
+          </div>
+        </details>)}
+        <a href="/#contact">Contact</a>
+      </div>
+      <details class="mobile-menu" data-nav-menu>
+        <summary>Menu</summary>
+        <div class="mobile-links">
+          <a href="/" aria-current={current('/')}>Home</a>
+          <a href="/#research">Research</a>
+          <details class="mobile-publications" data-nav-menu>
+            <summary>Publications</summary>
+            <div class="mobile-publication-links">
+              <a class="pub-nav-all" href="/publications/" aria-current={current('/publications/')}>All publications</a>
+              <div class="pub-nav-topics" role="group" aria-label="Publications by topic">
+                <p>Browse by topic</p>
+                {topics.map((topic) => <a href={topicUrl(topic)}>{topic}</a>)}
+              </div>
+              {papersByYear.map((paper) => <a href={paper.page_url} aria-current={current(paper.page_url!)}>
+                <span>{definitions.get(paper.scholar_publication_id)!.short_title} <span class="pub-nav-year">({paper.year})</span></span>
+              </a>)}
+            </div>
+          </details>
+          {groups.map((group) => <details class="mobile-publications" data-nav-menu>
+            <summary>{group.label}</summary>
+            <div class="mobile-publication-links">
+              {group.links.map(([label, href]) => <a href={href} aria-current={current(href)}>{label}</a>)}
+            </div>
+          </details>)}
+          <a href="/#contact">Contact</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>

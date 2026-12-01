@@ -1,0 +1,75 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import PublicationCard from '../../components/PublicationCard.astro';
+import { publishedPage } from '../../lib/published';
+import { dateLabel, metrics, publications, scholarProfile, topics, verifiedAt, years } from '../../lib/research';
+
+const source = publishedPage('/publications/');
+---
+<SiteLayout head={source.head} path="/publications/">
+  <main id="main-content" class="astro-archive">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Publications</li></ol></nav>
+    </div>
+    <section class="hero astro-archive-hero">
+      <div class="container">
+        <h1>Publications</h1>
+        <p class="subtitle">Research on language learning, teaching and digital practices.</p>
+        <div class="buttons">
+          <a class="button primary" href="#all-publications">Browse the archive</a>
+          <a class="button" href={scholarProfile}>Google Scholar</a>
+        </div>
+      </div>
+    </section>
+    <section id="all-publications">
+      <div class="container">
+        <searchable-publications>
+          <div class="astro-archive-layout">
+            <div class="astro-archive-sidebar">
+              <form id="publication-filters" role="search" aria-label="Filter publications" hidden>
+                <h2>Find publications</h2>
+                <div class="astro-filter-search">
+                  <label for="publication-search">Search</label>
+                  <input id="publication-search" name="q" type="search" placeholder="Title, author or DOI" />
+                </div>
+                <div>
+                  <label for="publication-topic">Topic</label>
+                  <select id="publication-topic" name="topic">
+                    <option value="">All topics</option>
+                    {topics.map((topic) => <option value={topic}>{topic}</option>)}
+                  </select>
+                </div>
+                <div>
+                  <label for="publication-year">Year</label>
+                  <select id="publication-year" name="year">
+                    <option value="">All years</option>
+                    {years.map((year) => <option value={year}>{year}</option>)}
+                  </select>
+                </div>
+                <label class="astro-access-toggle"><input type="checkbox" name="open" /> Open full text only</label>
+                <button class="button" type="reset">Clear filters</button>
+              </form>
+              <div class="astro-archive-downloads">
+                <h2>Save the bibliography</h2>
+                <p>{publications.length} references</p>
+                <a class="button" href="/files/references/all-publications.ris" download>RIS</a>
+                <a class="button" href="/files/references/all-publications.bib" download>BibTeX</a>
+              </div>
+            </div>
+            <div>
+              <div class="astro-archive-results">
+                <h2 id="results-heading">Publication archive</h2>
+                <p id="publication-meta" aria-live="polite">{publications.length} publications</p>
+              </div>
+              <p class="astro-archive-metrics">Google Scholar: <strong>{metrics.citations} citations</strong> · h-index {metrics.h_index} · i10-index {metrics.i10_index}. Verified {dateLabel(verifiedAt)}.</p>
+              <p id="publication-empty" hidden>No matches. Try removing a filter or shortening your search.</p>
+              <div id="publication-list">
+                {publications.map((paper) => <PublicationCard paper={paper} context="archive" />)}
+              </div>
+            </div>
+          </div>
+        </searchable-publications>
+      </div>
+    </section>
+  </main>
+</SiteLayout>

@@ -1,0 +1,34 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import ResearchExplorer from '../components/ResearchExplorer.astro';
+import { publishedPage } from '../lib/published';
+
+const source = publishedPage('/');
+const profileStart = source.main.indexOf('<section id="about"');
+if (profileStart === -1) throw new Error('Missing homepage profile sections');
+const profile = source.main.slice(profileStart, source.main.lastIndexOf('</main>'));
+---
+<SiteLayout head={source.head} path="/">
+  <main id="main-content" class="academic-home">
+    <section class="hero astro-home-hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="home-affiliation">Ramón y Cajal Researcher · University of Seville</p>
+          <h1>Boris Vázquez-Calvo</h1>
+          <p class="home-lead">I study how people learn and teach languages through the things they read, translate, and create online.</p>
+          <p class="hero-description">My research follows learners from fan translation communities to teacher education classrooms. I’m currently interested in how future language teachers judge the texts, tools, and AI-generated feedback they use in their work.</p>
+          <div class="buttons">
+            <a class="button primary" href="#research">Explore publications <span aria-hidden="true">↓</span></a>
+            <a class="button" href="/files/cv/boris-vazquez-calvo-en.pdf" data-astro-reload>Academic CV (PDF)</a>
+            <a class="astro-work-link" href="#collaboration">Work with me</a>
+          </div>
+          <p class="language-link"><a href="/files/cv/boris-vazquez-calvo-es.pdf" lang="es" hreflang="es" data-astro-reload>Currículum en español (PDF)</a></p>
+        </div>
+        <div class="hero-photo-wrap"><img class="hero-photo" src="/assets/profile.jpg?v=2" alt="Boris Vázquez-Calvo"
+          width="2048" height="1366" fetchpriority="high" decoding="async" /></div>
+      </div>
+    </section>
+    <ResearchExplorer />
+    <Fragment set:html={profile} />
+  </main>
+</SiteLayout>
