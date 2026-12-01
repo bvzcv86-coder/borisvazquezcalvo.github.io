@@ -1,0 +1,26 @@
+---
+import type { GetStaticPaths } from 'astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { describe, details } from '../lib/research';
+import { escapeHtml, publishedPage, routes } from '../lib/published';
+
+export const getStaticPaths: GetStaticPaths = () => routes
+  .filter((route) => route !== '/' && route !== '/publications/')
+  .map((route) => ({ params: { path: route.slice(1, -1) }, props: { route } }));
+
+const { route } = Astro.props as { route: string };
+const source = publishedPage(route);
+const paper = details.find((publication) => publication.page_url === route);
+let main = source.main;
+
+if (paper) {
+  const { access } = describe(paper);
+  const marker = /(<p class="paper-venue">[^<]*<\/p>)/;
+  if (!marker.test(main)) throw new Error(`Missing publication action placement for ${route}`);
+  const read = access ? `<a class="button primary" data-astro-reload href="${escapeHtml(access.href)}">${escapeHtml(access.label)}</a>` : '';
+  main = main.replace(marker, (venue) => venue + `<div class="astro-paper-jump">${read}<a class="button" href="#cite">Cite this work</a></div>`);
+}
+---
+<SiteLayout head={source.head} path={route} bodyClass={source.bodyClass}>
+  <Fragment set:html={main} />
+</SiteLayout>

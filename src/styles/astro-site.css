@@ -1,0 +1,115 @@
+.astro-header .nav-links { gap: clamp(12px, 1.4vw, 22px); }
+.astro-header .dropdown-menu { overscroll-behavior: contain; }
+.astro-header .dropdown-menu > a[aria-current="page"],
+.astro-header .mobile-links a[aria-current="page"] { background: var(--accent-soft); }
+.astro-header .mobile-publications > summary { cursor: pointer; }
+.astro-header .mobile-publications[open] > summary { color: var(--accent); }
+.astro-home-hero .buttons { gap: 12px; }
+.astro-home-hero .button.primary { gap: 10px; }
+.astro-work-link { display: inline-flex; min-height: 44px; align-items: center; padding-inline: 5px; text-decoration: underline; text-underline-offset: .16em; }
+.astro-home-hero .hero-description { margin-bottom: 24px; }
+
+research-explorer, searchable-publications { display: block; }
+.astro-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 18px 28px;
+  margin-bottom: 24px;
+}
+.astro-section-heading p, .astro-section-heading h2 { margin: 0; }
+.astro-quick-search { display: flex; flex-wrap: wrap; gap: 8px; width: min(100%, 400px); }
+.astro-quick-search input { flex: 1 1 170px; min-width: 0; }
+.astro-quick-search input, .astro-archive-sidebar :is(input[type="search"], select) {
+  border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--text); padding: 8px 11px;
+}
+.astro-research-layout { display: grid; grid-template-columns: minmax(190px, 245px) minmax(0, 1fr); gap: clamp(18px, 3.4vw, 42px); }
+.astro-topic-nav { display: grid; align-content: start; gap: 5px; padding: 0; font-size: .99rem; }
+.academic-home .astro-topic-nav a {
+  display: flex; min-height: 44px; align-items: center; justify-content: space-between; gap: 9px;
+  padding: 9px 10px; border-radius: 6px; text-decoration: none; line-height: 1.28; font-weight: 650;
+  border: 1px solid transparent; transition: background-color .14s ease, border-color .14s ease;
+}
+.astro-topic-nav a:hover, .astro-topic-nav a[aria-current="true"] { background: var(--accent-soft); }
+.astro-topic-nav a[aria-current="true"] { border-color: var(--accent); }
+.astro-topic-count { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .88em; flex: none; }
+.astro-topic-panel { padding: 0 0 26px; }
+.astro-topic-panel:last-child { padding-bottom: 0; }
+.astro-topic-panel > h3 { margin: 0 0 6px; }
+.astro-topic-panel > p { margin: 0 0 15px; color: var(--muted); }
+.astro-examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 12px; }
+.astro-topic-all { display: inline-flex; align-items: center; min-height: 44px; gap: 8px; margin-top: 6px; font-weight: 650; }
+.astro-research-more { margin: 19px 0 0; }
+
+.astro-paper {
+  min-width: 0; padding: 19px 0 23px; border-top: 1px solid var(--line); overflow-wrap: anywhere;
+}
+.astro-paper.compact {
+  padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg);
+}
+.astro-paper :is(h3, h4) {
+  margin: 0 0 6px; font-family: "Source Serif 4", Georgia, serif; font-weight: 600;
+  font-size: clamp(1.16rem, 2.2vw, 1.5rem); line-height: 1.24;
+}
+.astro-paper h4 { font-size: 1.18rem; }
+.astro-paper :is(h3,h4) a { color: var(--text); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .16em; }
+.astro-paper :is(h3,h4) a:hover, .astro-paper :is(h3,h4) a:focus-visible { text-decoration-color: var(--accent); }
+.astro-paper p { margin: 0 0 6px; }
+.astro-paper-meta { color: var(--accent); font-size: .9rem; font-weight: 650; }
+.astro-paper-authors { font-weight: 600; }
+.astro-paper-venue, .astro-paper-summary { color: var(--muted); }
+.astro-paper-doi, .astro-paper-citations { font-size: .89rem; color: var(--muted); }
+.astro-paper-citations { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.astro-paper-citations a, .astro-paper-doi a { text-decoration: underline; }
+.astro-topic-tags { display: flex; flex-wrap: wrap; list-style: none; gap: 5px 8px; padding: 0; margin: 10px 0; }
+.astro-topic-tags a { display: inline-flex; align-items: center; min-height: 30px; background: var(--accent-soft); border-radius: 4px; padding: 4px 8px; font-size: .86rem; line-height: 1.3; }
+.astro-paper-actions { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: start; gap: 7px; margin-top: 10px; }
+.astro-paper-actions .button { font-size: .9rem; padding: 7px 11px; }
+.astro-inline-cite { min-width: 0; }
+.astro-inline-cite summary { list-style: none; gap: 6px; }
+.astro-inline-cite summary::-webkit-details-marker { display: none; }
+.astro-inline-cite summary::after { content: "▾"; }
+.astro-inline-cite[open] summary::after { content: "▴"; }
+.astro-cite-body { margin-top: 8px; padding: 10px 12px; border-left: 2px solid var(--accent); background: var(--accent-soft); }
+.astro-cite-body .copy-status:empty { margin: 0; }
+.astro-cite-body .copy-status { margin-top: 6px; }
+.astro-cite-body textarea { width: 100%; min-height: 8em; padding: 6px; font: inherit; color: var(--text); background: var(--card); border: 1px solid var(--line); }
+.astro-cite-actions { display: flex; flex-wrap: wrap; gap: 5px; }
+.astro-paper-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 15px 0 0; }
+.astro-paper-jump .button { padding: 7px 14px; }
+
+.astro-archive #all-publications { padding-block: 36px 62px; }
+.astro-archive-layout { display: grid; grid-template-columns: minmax(200px, 250px) minmax(0,1fr); gap: clamp(22px, 4vw, 52px); align-items: start; }
+.astro-archive-sidebar { border: 1px solid var(--line); background: var(--card); border-radius: 9px; padding: 16px; }
+.astro-archive-sidebar form { display: grid; gap: 7px; margin-bottom: 18px; }
+.astro-archive-sidebar h2 { margin: 0 0 5px; font-size: 1.18rem; line-height: 1.22; }
+.astro-archive-sidebar label { font-weight: 650; font-size: .91rem; }
+.astro-archive-sidebar :is(input[type="search"], select) { display: block; width: 100%; min-width: 0; margin-bottom: 4px; }
+.astro-access-toggle { display: flex; align-items: center; gap: 8px; min-height: 39px; cursor: pointer; }
+.astro-access-toggle input { block-size: 1rem; inline-size: 1rem; min-height: 1rem; accent-color: var(--accent); }
+.astro-archive-downloads { border-top: 1px solid var(--line); padding-top: 14px; }
+.astro-archive-downloads p { margin: 0 0 9px; font-size: .92rem; color: var(--muted); }
+.astro-archive-downloads .button { padding: 6px 12px; }
+.astro-archive-results { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; }
+.astro-archive-results h2 { margin: 0; font-size: clamp(1.43rem, 3vw, 2rem); }
+.astro-archive-results p { margin: 0; color: var(--muted); font-variant-numeric: tabular-nums; }
+.astro-archive-metrics { margin: 10px 0; color: var(--muted); font-size: .94rem; }
+
+@media (max-width: 740px) {
+  .astro-research-layout, .astro-archive-layout { grid-template-columns: minmax(0, 1fr); }
+  .astro-topic-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .astro-topic-nav a { overflow-wrap: anywhere; }
+  .astro-archive-sidebar form { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 10px; align-items: end; }
+  .astro-archive-sidebar form :is(h2, .astro-filter-search) { grid-column: 1 / -1; }
+  .astro-archive #all-publications { padding-top: 22px; }
+}
+@media (max-width: 620px) {
+  .astro-header .mobile-links .mobile-publications { grid-column: 1 / -1; }
+  .astro-paper-actions:has(.astro-inline-cite[open]) { grid-template-columns: minmax(0,1fr); justify-items: start; }
+  .astro-paper-actions:has(.astro-inline-cite[open]) .astro-inline-cite { width: 100%; }
+}
+@media (max-width: 360px) {
+  .astro-topic-nav { grid-template-columns: minmax(0, 1fr); }
+  .astro-quick-search .button { padding-inline: 12px; }
+}

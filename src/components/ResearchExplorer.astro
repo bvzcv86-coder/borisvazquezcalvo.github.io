@@ -1,0 +1,46 @@
+---
+import { examples, publications, topicCards, topicKey, topicUrl } from '../lib/research';
+import PublicationCard from './PublicationCard.astro';
+---
+<section id="research" class="astro-research home-section home-band" aria-labelledby="publications">
+  <div class="container">
+    <div class="astro-section-heading">
+      <div>
+        <h2 id="publications">Explore research</h2>
+        <p>Find a paper to read, share or cite.</p>
+      </div>
+      <form class="astro-quick-search" role="search" aria-label="Search publications" action="/publications/#all-publications" method="get">
+        <label class="sr-only" for="home-search">Search publications</label>
+        <input id="home-search" name="q" type="search" placeholder="Title, author or DOI" />
+        <button type="submit" class="button primary">Search</button>
+      </form>
+    </div>
+    <research-explorer>
+      <div class="astro-research-layout">
+        <nav class="astro-topic-nav" aria-label="Explore publications by topic">
+          {topicCards.map(([topic]) => {
+            const count = publications.filter((paper) => paper.topics.includes(topic)).length;
+            return <a href={`#research-${topicKey(topic)}`} data-explore-topic>
+              <span>{topic}</span><span class="astro-topic-count" aria-label={`${count} ${count === 1 ? 'publication' : 'publications'}`}>{count}</span>
+            </a>;
+          })}
+        </nav>
+        <div>
+          <p class="sr-only" id="research-status" role="status" data-explore-status></p>
+          {topicCards.map(([topic, summary]) => {
+            const key = topicKey(topic);
+            return <section id={`research-${key}`} class="astro-topic-panel" data-explore-panel aria-labelledby={`research-title-${key}`}>
+              <h3 id={`research-title-${key}`}>{topic}</h3>
+              <p>{summary}</p>
+              <div class="astro-examples">
+                {examples(topic).map((paper) => <PublicationCard paper={paper} context={key} compact />)}
+              </div>
+              <a class="astro-topic-all" href={topicUrl(topic)} data-astro-prefetch>All publications on this topic <span aria-hidden="true">→</span></a>
+            </section>;
+          })}
+        </div>
+      </div>
+    </research-explorer>
+    <p id="topics" class="astro-research-more"><a href="/publications/" data-astro-prefetch>Browse all {publications.length} publications</a> · <a href="/topics/">Research areas</a></p>
+  </div>
+</section>
