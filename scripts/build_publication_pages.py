@@ -83,8 +83,9 @@ def ris(p, d):
         if len(pages) == 2: lines += ['EP  - ' + pages[1]]
     elif d.get('article_number'):
         lines += ['SP  - ' + d['article_number']]
-    if d.get('pdf'):
-        lines += ['L1  - ' + absolute(d['pdf'])]
+    pdf = d.get('pdf') or d.get('publisher_pdf')
+    if pdf:
+        lines += ['L1  - ' + absolute(pdf)]
     lines += ['ER  - ', '']
     return '\n'.join(lines) + '\n'
 
@@ -146,6 +147,9 @@ def scholarly_head(p, d, url):
         schema['isAccessibleForFree'] = True
         schema['encoding'] = {'@type':'MediaObject','contentUrl':absolute(d['pdf']),'encodingFormat':'application/pdf'}
         schema['license'] = d['license_url']
+    elif d.get('publisher_pdf'):
+        schema['isAccessibleForFree'] = True
+        schema['encoding'] = {'@type':'MediaObject','contentUrl':d['publisher_pdf'],'encodingFormat':'application/pdf'}
     crumb = {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[
         {'@type':'ListItem','position':i,'name':name,'item':address} for i,(name,address) in enumerate([
         ('Home',SITE+'/'),('Publications',SITE+'/publications/'),(d['short_title'],url)],1)]}
@@ -165,6 +169,8 @@ def page(p, d, definitions, by_id, header, footer):
                 'Open PDF' if d.get('pdf') else ('Read repository copy' if d.get('repository') else 'Read at publisher'), 'button primary')
     if d.get('pdf'):
         read += link(d['pdf'], 'Download PDF', 'button', download=True)
+    elif d.get('publisher_pdf'):
+        read += link(d['publisher_pdf'], 'Open publisher PDF', 'button')
     elif d.get('remote_pdf'):
         read += link(d['remote_pdf'], 'Open repository PDF', 'button')
     read += link(doi, 'Publisher / DOI', 'text-action')
@@ -276,7 +282,7 @@ def main():
         source = re.sub(r'(<div class="mobile-links">.*?)(<a href="/publications/"(?: aria-current="page")?>Publications</a>)',lambda m:m[1]+mobile,source,flags=re.S)
         source = source.replace('/publications/#featured','/publications/').replace('Read, save and cite selected research','Read, save and cite research')
         path.write_text(source)
-    print('Built 16 publication pages and 34 reference files (15 selected works + recent AI article).')
+    print(f'Built {len(definitions)} publication pages and {2 * (len(definitions) + 1)} reference files.')
 
 if __name__ == '__main__':
     main()

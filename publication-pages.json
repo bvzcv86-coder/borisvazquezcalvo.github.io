@@ -631,6 +631,47 @@
       "verified_at": "2026-10-07"
     },
     {
+      "id": "qcOWEqgAAAAJ:ldfaerwXgEUC",
+      "slug": "language-learners-social-media-engagement-autonomy-and-algorithmic-awareness",
+      "short_title": "Social media, learner autonomy, and algorithmic awareness",
+      "group": "Informal learning and social media",
+      "summary": "How can language learners find more content in the languages they are studying? This study explores what happens when students examine and deliberately shape their social media recommendations.",
+      "method": "Twenty-six students across four courses at the University of Aveiro completed an activity connecting classroom work with their own social media use. Three courses taught Russian and one taught Spanish. The analysis drew on students’ diaries, concept maps, post-activity questionnaires, and teacher notes.",
+      "findings": [
+        "Students reported paying closer attention to how recommendations worked and taking steps to find more content in languages other than English.",
+        "They used subtitles to follow content and explored topics they already cared about in the language they were studying.",
+        "They identified limits to learning through their feeds, including limited opportunities for interaction."
+      ],
+      "scope": "The study describes practices and reflections from a small group of university students. It did not measure changes in language proficiency.",
+      "use": "Ask students to note which languages appear in a feed, then search for a topic they enjoy in the language they are learning and follow a relevant creator. Have them compare the suggestions they see over several days and discuss what helped them understand the content. The article’s activity design and appendices provide prompts and a diary template for a longer version.",
+      "creators": [
+        {
+          "given": "Liudmila",
+          "family": "Shafirova"
+        },
+        {
+          "given": "Boris",
+          "family": "Vazquez-Calvo"
+        },
+        {
+          "given": "Maria Helena",
+          "family": "Araújo e Sá"
+        }
+      ],
+      "journal": "Research and Practice in Technology Enhanced Learning",
+      "volume": "22",
+      "issue": "",
+      "pages": "",
+      "article_number": "020",
+      "kind": "article",
+      "language": "en",
+      "source": "https://rptel.apsce.net/index.php/RPTEL/article/view/2027-22020",
+      "publisher_pdf": "https://rptel.apsce.net/index.php/RPTEL/article/view/2027-22020/517",
+      "selected": false,
+      "access_note": "The journal provides the full text in open access. Its recommended citation uses 2026, the year of online publication, for article 020 in volume 22 (2027).",
+      "verified_at": "2026-12-01"
+    },
+    {
       "id": "qcOWEqgAAAAJ:70eg2SAEIzsC",
       "slug": "ai-is-like-fire",
       "short_title": "Language teachers’ attitudes towards AI",

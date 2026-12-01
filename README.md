@@ -4,6 +4,8 @@ The publication archive includes 15 selected works with readable research pages,
 verified reading links, citation metadata and RIS/BibTeX downloads. Six papers have
 unchanged, licensed PDF copies with optional previews. The recent AI article also
 has reference downloads; its PDF is not hosted while access conditions apply.
+The article on social media, learner autonomy, and algorithmic awareness has a
+research page with a link to the publisher's open PDF.
 
 To update a research summary or a verified access link, edit
 `publication-pages.json`. Bibliographic details remain in `publications.json`.
@@ -14,8 +16,9 @@ python scripts/build_publication_pages.py
 python scripts/render_publications.py
 ```
 
-Keep creator names and editor roles as printed in the source publication. Use
-the final issue year in references and retain an earlier online date as a note.
+Keep creator names and editor roles as printed in the source publication. Follow
+the publisher's recommended citation year and explain online and issue dates
+when they differ.
 Add hosted PDFs only after checking distribution terms, preserve the original
 file and supply its source and licence. The full archive offers one RIS and one BibTeX download per publication and a collection in each format. For a work without a dedicated page, add its structured bibliography under `reference` in `publications.json`. Regenerate with `python scripts/render_publications.py` and commit the generated files in `files/references/` alongside the archive.
 

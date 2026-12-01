@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://borisvazquezcalvo.com/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://borisvazquezcalvo.com/materials/</loc>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://borisvazquezcalvo.com/news/</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://borisvazquezcalvo.com/news/ai-is-like-fire-published/</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://borisvazquezcalvo.com/publications/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://borisvazquezcalvo.com/publications/ai-is-like-fire/</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://borisvazquezcalvo.com/talks/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://borisvazquezcalvo.com/teaching/</loc>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://borisvazquezcalvo.com/topics/informal-digital-language-learning/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://borisvazquezcalvo.com/topics/language-teacher-education/</loc>
@@ -127,5 +127,9 @@
   <url>
     <loc>https://borisvazquezcalvo.com/publications/untangling-the-web/</loc>
     <lastmod>2026-10-07</lastmod>
+  </url>
+  <url>
+    <loc>https://borisvazquezcalvo.com/publications/language-learners-social-media-engagement-autonomy-and-algorithmic-awareness/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
 </urlset>
