@@ -27,9 +27,25 @@
     count.textContent = `${shown} of ${records.length} publications`;
     empty.hidden = shown !== 0;
   };
+  const restoreTopic = () => {
+    const requested = new URLSearchParams(location.search).get('topic');
+    topic.value = [...topic.options].some(option => option.value === requested) ? requested : '';
+    filter();
+  };
+  const syncTopic = () => {
+    const url = new URL(location.href);
+    if (topic.value) url.searchParams.set('topic', topic.value);
+    else url.searchParams.delete('topic');
+    history.replaceState(null, '', url);
+  };
   form.hidden = false;
+  restoreTopic();
   form.addEventListener('submit', event => event.preventDefault());
   form.addEventListener('input', filter);
-  form.addEventListener('change', filter);
-  form.addEventListener('reset', () => requestAnimationFrame(filter));
+  form.addEventListener('change', event => {
+    if (event.target === topic) syncTopic();
+    filter();
+  });
+  form.addEventListener('reset', () => requestAnimationFrame(() => { syncTopic(); filter(); }));
+  window.addEventListener('popstate', restoreTopic);
 })();

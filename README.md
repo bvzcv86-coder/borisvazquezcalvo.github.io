@@ -14,6 +14,7 @@ Then regenerate the pages and reference files:
 ```sh
 python scripts/build_publication_pages.py
 python scripts/render_publications.py
+python scripts/build_home_research.py
 ```
 
 Keep creator names and editor roles as printed in the source publication. Follow
@@ -24,6 +25,16 @@ file and supply its source and licence. The full archive offers one RIS and one 
 
 The weekly citation workflow preserves
 these curated fields and renders only the archive region.
+
+The homepage explorer uses the same curated publication and citation data. Edit
+the topic lists in `scripts/build_home_research.py` to change the selection. Its
+topic links and citation disclosures work without JavaScript; the optional
+script switches views in place and retains the selected topic in the URL.
+Archive topics are assigned in `publications.json`. Tag a work by its main
+subject and any substantial overlap. Use language teacher education for
+work on teachers’ learning or professional practice, and distinguish informal
+learning from structured teaching. The Publications menu uses the archive’s
+topic labels, and its links open the corresponding filter.
 
 **Language learning, teaching, and digital practices.**
 

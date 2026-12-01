@@ -9,6 +9,7 @@ import html
 import json
 import re
 from pathlib import Path
+from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://borisvazquezcalvo.com'
@@ -196,12 +197,12 @@ def page(p, d, definitions, by_id, header, footer):
 <title>{esc(title)}</title><meta name="description" content="{esc(d['summary'])}" />
 <meta name="author" content="Boris Vázquez-Calvo" />
 <link rel="canonical" href="{url}" /><link rel="icon" href="/favicon.svg?v=1" type="image/svg+xml" />
-<meta name="theme-color" content="#111827" />
+<meta name="theme-color" content="#f0f3f9" />
 <meta property="og:title" content="{esc(title)}" /><meta property="og:description" content="{esc(d['summary'])}" />
 <meta property="og:type" content="article" /><meta property="og:url" content="{url}" />
 <meta property="og:image" content="{SITE}/assets/profile.jpg" /><meta name="twitter:card" content="summary" />
 <link rel="stylesheet" href="/assets/styles/layout-d90be46cfc81.css" />
-<link rel="stylesheet" href="/assets/site.css?v=20261007p1" />
+<link rel="stylesheet" href="/assets/site.css?v=20261201e1" />
 <link rel="stylesheet" href="/assets/publication-pages.css?v=20261007" />
 {scholarly_head(p,d,url)}
 </head><body class="research-paper"><a class="skip-link" href="#main-content">Skip to content</a>{header}
@@ -231,9 +232,13 @@ def page(p, d, definitions, by_id, header, footer):
 <p>{link(GROUPS[d['group']], esc(d['group']))} · {link('/materials/', 'Teaching and open materials')} · {link('/publications/','More publications')}</p></section>
 <p class="verification-note">Publication details and access links checked {d['verified_at']}. {link(d['source'] or doi, 'Source record')}.</p>
 </article></div></main>{footer}
-<script src="/assets/site.js?v=20261007p1" defer></script>
+<script src="/assets/site.js?v=20261201e1" defer></script>
 <script src="/assets/publication-pages.js?v=20261007" defer></script>
 </body></html>\n'''
+
+def archive_topic_url(topic):
+    return '/publications/?' + urlencode({'topic': topic}) + '#all-publications'
+
 
 def publication_menu(definitions, by_id, route):
     entries = []
@@ -243,8 +248,12 @@ def publication_menu(definitions, by_id, route):
         entries.append(f'<a href="{p["page_url"]}"{current}><span>{esc(d["short_title"])} <span class="pub-nav-year">({p["year"]})</span></span></a>')
     current = ' aria-current="page"' if route=='/publications/' else ''
     all_link = f'<a class="pub-nav-all" href="/publications/"{current}>All publications</a>'
-    desktop = '<details class="nav-item"><summary>Publications</summary><div class="dropdown-menu publications-menu">'+all_link+''.join(entries)+'</div></details>'
-    mobile = '<details class="mobile-publications"><summary>Publications</summary><div class="mobile-publication-links">'+all_link+''.join(entries)+'</div></details>'
+    topics = sorted({t for p in by_id.values() for t in p.get('topics', [])})
+    topic_links = ''.join(f'<a href="{esc(archive_topic_url(topic))}">{esc(topic)}</a>' for topic in topics)
+    topic_group = '<div class="pub-nav-topics" role="group" aria-label="Publications by topic"><p>Browse by topic</p>' + topic_links + '</div>'
+    items = all_link + topic_group + ''.join(entries)
+    desktop = '<details class="nav-item"><summary>Publications</summary><div class="dropdown-menu publications-menu">'+items+'</div></details>'
+    mobile = '<details class="mobile-publications"><summary>Publications</summary><div class="mobile-publication-links">'+items+'</div></details>'
     return desktop, mobile
 
 def main():

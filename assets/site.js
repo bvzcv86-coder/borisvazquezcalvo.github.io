@@ -10,9 +10,12 @@
   }));
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
-    const open = menus.find(menu => menu.open && menu.contains(document.activeElement)) || menus.find(menu => menu.open);
-    menus.forEach(menu => { menu.open = false; });
-    if (open) open.querySelector('summary').focus();
+    const openMenus = menus.filter(menu => menu.open).reverse();
+    const open = openMenus.find(menu => menu.contains(document.activeElement)) || openMenus[0];
+    if (!open) return;
+    open.open = false;
+    open.querySelector('summary').focus();
+    event.preventDefault();
   });
   document.addEventListener('click', event => {
     if (!event.target.closest('header details') || event.target.closest('header details a')) {

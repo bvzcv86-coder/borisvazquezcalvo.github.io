@@ -29,7 +29,10 @@
         "publisher": "Peter Lang",
         "series": "Language in the Digital Age",
         "note": "Forthcoming"
-      }
+      },
+      "topics": [
+        "Language teaching and learning"
+      ]
     },
     {
       "year": "2026",
@@ -43,7 +46,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:2P1L_qKh6hAC",
       "topics": [
-        "Language teacher education"
+        "Language teacher education",
+        "Digital literacies"
       ],
       "reference": {
         "slug": "making-digitised-emotions-and-identities-legible-humour-stance-and",
@@ -76,7 +80,9 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:ldfaerwXgEUC",
       "topics": [
-        "Social media and video games"
+        "Informal digital language learning",
+        "Social media and video games",
+        "Language teaching and learning"
       ],
       "crossref_citations": 0,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -109,8 +115,8 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:70eg2SAEIzsC",
       "page_url": "/publications/ai-is-like-fire/",
       "topics": [
-        "Language teacher education",
-        "AI and language education"
+        "AI and language technologies",
+        "Language teacher education"
       ],
       "crossref_citations": 0,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00"
@@ -127,8 +133,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:35N4QoGY0k4C",
       "topics": [
-        "Informal digital language learning",
         "Fandom and fan translation",
+        "Informal digital language learning",
         "Social media and video games"
       ],
       "crossref_citations": 0,
@@ -156,8 +162,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:NaGl4SEjCO4C",
       "topics": [
-        "Informal digital language learning",
-        "TELL/CALL"
+        "Informal digital language learning"
       ],
       "crossref_citations": 0,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -188,7 +193,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:RYcK_YlVTxYC",
       "topics": [
-        "TELL/CALL"
+        "Language teaching and learning"
       ],
       "crossref_citations": 3,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -221,7 +226,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:JV2RwH3_ST0C",
       "topics": [
         "Social media and video games",
-        "TELL/CALL"
+        "Informal digital language learning"
       ],
       "crossref_citations": 1,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -248,7 +253,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:M3NEmzRMIkIC",
       "topics": [
         "Fandom and fan translation",
-        "TELL/CALL"
+        "Language teaching and learning"
       ],
       "crossref_citations": 1,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -286,8 +291,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:TFP_iSt0sucC",
       "topics": [
-        "Fandom and fan translation",
-        "TELL/CALL"
+        "Fandom and fan translation"
       ],
       "crossref_citations": 1,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -315,8 +319,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:j3f4tGmQtD8C",
       "topics": [
-        "Informal digital language learning",
-        "TELL/CALL"
+        "Informal digital language learning"
       ],
       "crossref_citations": 14,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -347,10 +350,9 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:_kc_bZDykSQC",
       "topics": [
-        "Informal digital language learning",
         "Fandom and fan translation",
-        "Social media and video games",
-        "TELL/CALL"
+        "Informal digital language learning",
+        "Social media and video games"
       ],
       "crossref_citations": 15,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -390,7 +392,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:iH-uZ7U-co4C",
       "topics": [
         "Digital literacies",
-        "TELL/CALL"
+        "Language teaching and learning"
       ],
       "crossref_citations": 0,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -408,8 +410,9 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:4JMBOYKVnBMC",
       "topics": [
+        "Language teaching and learning",
         "Fandom and fan translation",
-        "TELL/CALL"
+        "Digital literacies"
       ],
       "crossref_citations": 0,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -428,7 +431,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:qjMakFHDy7sC",
       "topics": [
         "Social media and video games",
-        "TELL/CALL"
+        "Language teaching and learning"
       ],
       "crossref_citations": 58,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -447,8 +450,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:YFjsv_pBGBYC",
       "topics": [
         "Language teacher education",
-        "Digital literacies",
-        "TELL/CALL"
+        "Digital literacies"
       ],
       "open_url": "https://zenodo.org/records/15192317",
       "reference": {
@@ -475,8 +477,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:bEWYMUwI8FkC",
       "topics": [
-        "Fandom and fan translation",
-        "TELL/CALL"
+        "Fandom and fan translation"
       ],
       "crossref_citations": 0,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -503,7 +504,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:Zph67rFs4hoC",
       "topics": [
-        "TELL/CALL"
+        "Language teaching and learning"
       ],
       "crossref_citations": 4,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -534,8 +535,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:_FxGoFyzp5QC",
       "topics": [
         "Informal digital language learning",
-        "Social media and video games",
-        "TELL/CALL"
+        "Social media and video games"
       ],
       "crossref_citations": 8,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -554,8 +554,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:2osOgNQ5qMEC",
       "topics": [
-        "Informal digital language learning",
-        "TELL/CALL"
+        "Informal digital language learning"
       ],
       "crossref_citations": 204,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -574,8 +573,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:RHpTSmoSYBkC",
       "topics": [
-        "Digital literacies",
-        "TELL/CALL"
+        "Digital literacies"
       ],
       "crossref_citations": 1,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -602,7 +600,9 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:3fE2CSJIrl8C",
       "topics": [
-        "Fandom and fan translation"
+        "Fandom and fan translation",
+        "Digital literacies",
+        "Social media and video games"
       ],
       "crossref_citations": 11,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -631,8 +631,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:mVmsd5A6BfQC",
       "topics": [
-        "Fandom and fan translation",
-        "TELL/CALL"
+        "Fandom and fan translation"
       ],
       "reference": {
         "slug": "a-sociocultural-account-of-fan-translation-practices-that-center",
@@ -656,8 +655,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:ufrVoPGSRksC",
       "topics": [
-        "Informal digital language learning",
-        "Social media and video games"
+        "Social media and video games",
+        "Informal digital language learning"
       ],
       "crossref_citations": 9,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -685,10 +684,9 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:qxL8FJ1GzNcC",
       "topics": [
-        "Informal digital language learning",
         "Fandom and fan translation",
-        "Social media and video games",
-        "TELL/CALL"
+        "Informal digital language learning",
+        "Social media and video games"
       ],
       "crossref_citations": 28,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -706,8 +704,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:aqlVkmm33-oC",
       "topics": [
-        "Language teacher education",
-        "TELL/CALL"
+        "Language teaching and learning",
+        "AI and language technologies"
       ],
       "crossref_citations": 3,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -736,7 +734,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:M3ejUd6NZC8C",
       "topics": [
-        "Fandom and fan translation"
+        "Fandom and fan translation",
+        "Digital literacies"
       ],
       "crossref_citations": 7,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -767,7 +766,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:hC7cP41nSMkC",
       "topics": [
         "Fandom and fan translation",
-        "TELL/CALL"
+        "Language teaching and learning"
       ],
       "crossref_citations": 0,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -795,7 +794,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:ZeXyd9-uunAC",
       "topics": [
-        "TELL/CALL"
+        "Digital research methods"
       ],
       "reference": {
         "slug": "etnografia-en-la-era-pos-digital",
@@ -820,8 +819,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:9ZlFYXVOiuMC",
       "topics": [
-        "AI and language education",
-        "TELL/CALL"
+        "AI and language technologies",
+        "Language teaching and learning"
       ],
       "reference": {
         "slug": "it-s-easy-you-click-and-it-comes-out",
@@ -851,8 +850,7 @@
       "topics": [
         "Digital literacies",
         "Informal digital language learning",
-        "Social media and video games",
-        "TELL/CALL"
+        "Social media and video games"
       ],
       "crossref_citations": 10,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -871,7 +869,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:8k81kl-MbHgC",
       "topics": [
         "Fandom and fan translation",
-        "TELL/CALL"
+        "Digital literacies"
       ],
       "crossref_citations": 5,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -902,7 +900,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:UeHWp8X0CEIC",
       "topics": [
         "Social media and video games",
-        "TELL/CALL"
+        "Language teaching and learning"
       ],
       "crossref_citations": 4,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -961,8 +959,8 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:4DMP91E08xMC",
       "topics": [
         "Fandom and fan translation",
-        "Social media and video games",
-        "TELL/CALL"
+        "Digital literacies",
+        "Social media and video games"
       ],
       "crossref_citations": 23,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -981,8 +979,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:5nxA0vEk-isC",
       "topics": [
-        "Digital literacies",
-        "TELL/CALL"
+        "Digital literacies"
       ],
       "reference": {
         "slug": "competencia-digital-y-new-literacies-de-jovenes-preadolescentes-diversidad",
@@ -1006,9 +1003,7 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:WF5omc3nYNoC",
       "topics": [
-        "Fandom and fan translation",
-        "Social media and video games",
-        "TELL/CALL"
+        "Fandom and fan translation"
       ],
       "reference": {
         "slug": "an-overview-of-multimodal-fan-translation-fansubbing-fandubbing-fan",
@@ -1037,8 +1032,7 @@
       "topics": [
         "Digital literacies",
         "Informal digital language learning",
-        "Social media and video games",
-        "TELL/CALL"
+        "Social media and video games"
       ],
       "page_url": "/publications/online-ecology-gamer/",
       "open_url": "/files/online-ecology-gamer.pdf"
@@ -1056,7 +1050,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:_Qo2XoVZTnwC",
       "topics": [
         "Digital literacies",
-        "TELL/CALL"
+        "Language teaching and learning"
       ],
       "reference": {
         "slug": "el-aprovechamiento-de-practicas-letradas-digitales-en-educacion-secundaria",
@@ -1081,7 +1075,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:R3hNpaxXUhUC",
       "topics": [
-        "TELL/CALL"
+        "AI and language technologies",
+        "Language teaching and learning"
       ],
       "reference": {
         "slug": "el-papel-de-la-traduccion-y-las-tecnologias-linguisticas",
@@ -1105,7 +1100,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:9yKSN-GCB0IC",
       "topics": [
-        "TELL/CALL"
+        "Language teaching and learning",
+        "Digital literacies"
       ],
       "crossref_citations": 3,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -1135,7 +1131,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:-f6ydRqryjwC",
       "topics": [
-        "TELL/CALL"
+        "Language teaching and learning",
+        "Digital literacies"
       ],
       "reference": {
         "slug": "enmendando-la-red-cuatro-buenas-practicas-tic-en-la",
@@ -1161,8 +1158,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:YOwf2qJgpHMC",
       "topics": [
-        "AI and language education",
-        "TELL/CALL"
+        "AI and language technologies",
+        "Language teaching and learning"
       ],
       "crossref_citations": 5,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -1181,7 +1178,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:u5HHmVD_uO8C",
       "topics": [
-        "Digital literacies"
+        "Digital literacies",
+        "Language teaching and learning"
       ],
       "crossref_citations": 2,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -1209,7 +1207,9 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:zYLM7Y9cAGgC",
       "topics": [
-        "TELL/CALL"
+        "Language teaching and learning",
+        "Digital literacies",
+        "AI and language technologies"
       ],
       "reference": {
         "slug": "digital-language-learning-from-a-multilingual-perspective-the-use",
@@ -1231,7 +1231,10 @@
       "doi": "10.14705/rpnet.2016.tislid2014.423",
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:dhFuZR0502QC",
-      "topics": [],
+      "topics": [
+        "Language teaching and learning",
+        "AI and language technologies"
+      ],
       "crossref_citations": 1,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
       "reference": {
@@ -1258,7 +1261,7 @@
       "scholar_publication_id": "qcOWEqgAAAAJ:QIV2ME_5wuYC",
       "topics": [
         "Digital literacies",
-        "TELL/CALL"
+        "Language teaching and learning"
       ],
       "crossref_citations": 6,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -1277,7 +1280,8 @@
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:e5wmG9Sq2KIC",
       "topics": [
-        "Digital literacies"
+        "Digital literacies",
+        "Language teaching and learning"
       ],
       "crossref_citations": 2,
       "crossref_updated_at": "2026-12-01T20:47:22+00:00",
@@ -1305,7 +1309,9 @@
       "doi": "",
       "citations_updated_at": "2026-12-01T20:47:15+00:00",
       "scholar_publication_id": "qcOWEqgAAAAJ:IWHjjKOFINEC",
-      "topics": [],
+      "topics": [
+        "Language teaching and learning"
+      ],
       "reference": {
         "slug": "tecnologias-de-la-informacion-y-la-comunicacion-e-interculturalidad",
         "type": "incollection",
