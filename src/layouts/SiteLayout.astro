@@ -1,0 +1,27 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import SiteNav from '../components/SiteNav.astro';
+import { publishedPage } from '../lib/published';
+import '../styles/astro-site.css';
+
+const { head, path, bodyClass } = Astro.props as {
+  head: string; path: string; bodyClass?: string;
+};
+const { footer } = publishedPage('/');
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <Fragment set:html={head} />
+    <ClientRouter fallback="swap" />
+  </head>
+  <body class={bodyClass}>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <SiteNav path={path} />
+    <slot />
+    <Fragment set:html={footer} />
+    <script>
+      import '../scripts/interactions';
+    </script>
+  </body>
+</html>
