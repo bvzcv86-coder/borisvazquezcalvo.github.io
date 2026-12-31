@@ -6,14 +6,14 @@
       "slug": "untangling-the-web",
       "short_title": "Critical reading in digital environments",
       "group": "Critical digital literacies",
-      "summary": "A qualitative study of how translation students interpret the cultural positions and viewpoints in an online British news text.",
+      "summary": "Thirteen students read a British online news story for an English-to-Spanish translation task. Could they identify the writer’s point of view?",
       "method": "Thirteen students completed a reading and translation task. Five also took part in interviews and screen recordings of their online activity.",
       "findings": [
         "Many participants had difficulty identifying the viewpoint expressed in the text.",
         "The analysis linked these difficulties to limited attention to sociocultural context and ineffective use of online reading resources."
       ],
-      "use": "Use this study to inform research on critical digital reading and to design activities that ask learners to examine a text’s author, audience, cultural references and viewpoint.",
-      "scope": "A small qualitative study of one reading task; its contribution concerns reading practices and interpretation.",
+      "use": "Ask readers to mark two expressions that reveal the writer’s stance. Have them compare the article with another account of the event and explain whether they would now translate those expressions differently.",
+      "scope": "The study followed a small group of students through one reading task.",
       "creators": [
         {
           "given": "María José",
@@ -53,10 +53,10 @@
       "summary": "An investigation of how secondary-school learners use machine translation for reading and writing, and how teachers respond to these practices.",
       "method": "A qualitative, multilingual case study in two Catalan schools, using interviews, classroom observation and recordings of screen activity.",
       "findings": [
-        "The study describes different levels of teacher permission and student uses for comprehension, composition and revision.",
-        "Learners’ checking strategies vary in sophistication, pointing to a need for critical guidance in using language technologies."
+        "Teachers differed in when they allowed machine translation. Students used it to understand texts, compose their own writing, and revise drafts.",
+        "Students varied in how carefully they checked the output. The study makes a case for teaching them to revise an ambiguous source text before translating it."
       ],
-      "use": "Use the paper when examining machine translation literacy or planning classroom discussion of verification, revision and preparation of input texts.",
+      "use": "Have students translate a sentence with an ambiguous pronoun. Ask them to clarify the source text, translate it again, and explain how they would check which version carries the intended meaning.",
       "scope": "The study concerns the machine translation tools and school practices observed at the time of the research.",
       "creators": [
         {
@@ -90,13 +90,13 @@
       "slug": "online-ecology-gamer",
       "short_title": "The literacy ecology of a gamer",
       "group": "Fan translation and gaming",
-      "summary": "A case study of the literacy practices and language learning involved in translating video games and participating in online gaming communities.",
+      "summary": "A gamer translated games from English into Spanish for fun. Publishing his versions gave other players a place to discuss how the dialogue should read.",
       "method": "Digital ethnography combining interviews, online observation and screen recordings of a gamer’s translation workflow.",
       "findings": [
-        "Game translation involves linguistic, technical and sociocultural literacies across a network of online spaces.",
-        "Community feedback creates situated opportunities to discuss language and revise translations."
+        "Players, commenters, translators, and beta testers contributed to the work in different ways. Translating a game called for technical skills as well as close attention to language and culture.",
+        "When the translator was unsure about a phrase, other fans helped him work through the problem in the context of a game they knew."
       ],
-      "use": "Use this study in work on gaming literacies, affinity spaces and informal language learning, or as an example of studying the activity surrounding a digital text.",
+      "use": "Trace a single line of dialogue from a translator’s draft through player feedback to the revised game. At which point does a player’s knowledge of the game change a language decision?",
       "scope": "An exploratory single-participant case study, interpreted through New Literacy Studies.",
       "creators": [
         {
@@ -123,13 +123,14 @@
       "slug": "fan-translation-games-anime-fanfiction",
       "short_title": "Fan translation across games, anime and fanfiction",
       "group": "Fan translation and gaming",
-      "summary": "A comparison of three fan translators working with games, anime subtitles and fanfiction, connecting their translation activity with language learning.",
-      "method": "Qualitative digital ethnography using interviews, screenshots and screen recordings, framed by New Literacy Studies.",
+      "summary": "Fans translated games, anime, and fanfiction for readers and viewers who cared about the result. How did these audiences shape what translators learned?",
+      "method": "Through interviews, screenshots, and screen recordings, we followed three translators working from English into Spanish or from Japanese into Catalan.",
       "findings": [
-        "Translation provides opportunities for agency, creativity and identity work in fan communities.",
-        "The cases show language learning through peer feedback, independent inquiry and resourceful use of translation tools."
+        "When players questioned his translations, a game translator drew on official dictionaries to explain his choices.",
+        "An anime subtitler used Google Translate to switch between Japanese writing systems and prepared a glossary for each episode.",
+        "Most responses to a fanfiction translator’s work focused on the plot. A few readers commented on specific choices, such as when to omit pronouns in Spanish."
       ],
-      "use": "Use the study to examine fan translation as a social literacy practice and to inform activities connecting learner interests, translation and collaborative feedback.",
+      "use": "Have students compare feedback on a translation from two readers, one who knows the source language and one who follows the story. Ask what each reader noticed and which comments led to revisions.",
       "scope": "Three qualitative cases across different fandoms and language combinations.",
       "creators": [
         {
@@ -169,13 +170,13 @@
       "slug": "guerrilla-fan-translation",
       "short_title": "Guerrilla fan translation and language reflection",
       "group": "Fan translation and gaming",
-      "summary": "A study of a Catalan-speaking gaming community translating games from English into Catalan, with attention to collaboration and discussion about language.",
-      "method": "Digital ethnography with online interviews and observation; content analysis and focused analysis of metalinguistic discussions.",
+      "summary": "A Catalan-speaking group translated games from English into Catalan. Members also debated language choices when they reviewed a newcomer’s translation test.",
+      "method": "We observed the group online, interviewed members, and examined the exchanges in which they discussed language choices.",
       "findings": [
         "The translators develop shared roles and a community identity connected with producing cultural content in Catalan.",
         "Language learning opportunities arise through translating, discussing doubts with peers and reviewing prospective members’ translation tests."
       ],
-      "use": "Use this study for research on collaborative translation, language learning in digital wilds and the role of metalinguistic discussion in translation-based teaching.",
+      "use": "In a translation seminar, give small groups two candidate translations and ask them to agree on a recommendation. Collect the reasons they give and compare how they use examples, reference works, and personal judgments.",
       "scope": "Qualitative evidence from one fan-translation community.",
       "creators": [
         {
@@ -200,13 +201,13 @@
       "slug": "informal-digital-learning-english-review",
       "short_title": "Informal digital learning of English: a scoping review",
       "group": "Informal learning and social media",
-      "summary": "A review mapping research on informal digital learning of English and identifying questions for language education and future investigation.",
+      "summary": "How much do we know about the way informal English learning develops over time? Only two of the 30 studies in this review followed learners longitudinally.",
       "method": "A Web of Science search of research published between 1980 and 2019. Thirty studies met the review’s inclusion criteria.",
       "findings": [
-        "The literature covers linguistic, affective and cultural dimensions, alongside agency and digital literacies.",
-        "Mixed methods and qualitative approaches predominate; only two included studies used longitudinal data collection."
+        "Researchers studied language development, emotions, cultural knowledge, learner agency, and digital literacies.",
+        "Most studies used qualitative or mixed methods. Only two collected data over time, leaving questions about how learners’ practices change."
       ],
-      "use": "Use this review to frame an IDLE study, identify methodological gaps and situate work on language learning beyond the classroom.",
+      "use": "When planning a study of informal learning, choose one practice to revisit over several months. Record what learners do, why they do it, and how the evidence of learning changes across observations.",
       "scope": "The review reflects its database, search terms, inclusion criteria and historical search window.",
       "creators": [
         {
@@ -245,13 +246,13 @@
       "slug": "l2-vlogging-bilibili",
       "short_title": "Learning Spanish through vlogging on Bilibili",
       "group": "Informal learning and social media",
-      "summary": "A study of Chinese learners’ Spanish-language vlogs on Bilibili, examining video production, multilingual writing and interaction around learning.",
+      "summary": "Chinese vloggers speaking Spanish on Bilibili drew on textbooks, popular video formats, and comments that appeared directly over their videos.",
       "method": "Qualitative virtual ethnography and analysis of 134 Chinese-produced Spanish-language vlogs.",
       "findings": [
-        "Vloggers combine resources from formal education and informal media practices.",
-        "Subtitles, translation, feedback requests and danmu comments support multimodal expression and reflection on language."
+        "Vloggers combined material from Spanish classes with accounts of everyday life and formats they knew from YouTube.",
+        "They added Spanish subtitles and Chinese translations, invited feedback, and used time-linked comments known as danmu to display corrections over the video."
       ],
-      "use": "Use this study to inform research on learner-created video and to consider multilingual subtitles, reflection and peer feedback in language-learning projects.",
+      "use": "Ask learners to subtitle a short clip and invite a peer to leave a time-stamped comment about a phrase. Compare the original subtitle with the revised version and discuss the decision.",
       "scope": "The findings describe practices on one platform and in a particular learner context.",
       "creators": [
         {
@@ -288,14 +289,14 @@
       "slug": "serious-games-vocabulary-healthcare",
       "short_title": "Serious games, vocabulary and healthcare knowledge",
       "group": "Fan translation and gaming",
-      "summary": "A mixed-methods study of whether a serious game can support healthcare content learning and incidental English vocabulary acquisition.",
-      "method": "Iranian nursing students learned through Saving Lives or traditional instruction, with 80 participants in each group. Evidence included pre/post tests and questionnaire responses.",
+      "summary": "Could nursing students learn new English words while playing a game designed to teach healthcare? We compared students who played Saving Lives with students who received conventional instruction.",
+      "method": "Two groups of 80 nursing students in Iran took tests before and after instruction. A questionnaire also asked about their experience of playing the game.",
       "findings": [
-        "The game group showed significantly greater improvements in healthcare knowledge and incidental vocabulary acquisition.",
-        "The study discusses engagement, multimodal contextual information and repeated encounters with vocabulary in gameplay."
+        "Students who played Saving Lives made significantly larger gains in both healthcare knowledge and English vocabulary.",
+        "The game’s instructions repeatedly exposed players to the target words. Clues from the game helped students interpret those words as they played."
       ],
-      "use": "Use this study when investigating content and language learning through games, designing English for specific purposes activities, or comparing game-based and conventional instruction.",
-      "scope": "Evidence from a specific game, nursing-education context and study design; transfer to other settings requires evaluation.",
+      "use": "Choose a task in a professional field and identify the words learners encounter while making decisions. Assess their understanding of the task and their vocabulary separately.",
+      "scope": "The study compared two groups using one game in a nursing program. Other games and professions need their own evaluation.",
       "creators": [
         {
           "given": "Ali",
@@ -331,14 +332,14 @@
       "slug": "learning-korean-tiktok-youtube",
       "short_title": "Learning Korean through TikTok and YouTube comments",
       "group": "Informal learning and social media",
-      "summary": "An analysis of comments on Korean-learning videos, examining what participation around social media content contributes to language learning.",
+      "summary": "What happens in the comments below a Korean lesson? Across 570 comments on TikTok and YouTube, viewers shared resources and discussed Korean without interacting in Korean.",
       "method": "Exploratory observation of TikTok and YouTube and analysis of 570 English- and Spanish-language comments.",
       "findings": [
-        "Comments address creators, the community and questions about Korean, supporting resource sharing and language reflection.",
-        "The analysed comments contain no interaction in Korean: engagement around a language does not necessarily provide practice in that language."
+        "Viewers addressed creators and other learners, asked questions about Korean, and exchanged resources.",
+        "The sample contained no conversations in Korean. Talking about a language and practicing it can be quite different activities."
       ],
-      "use": "Use the study to examine comment-based learning or to design activities that connect language reflection with opportunities for target-language interaction.",
-      "scope": "Findings concern the sampled comments and videos, rather than measured changes in proficiency.",
+      "use": "Choose a question from a comment thread and invite students to build a short exchange in the language they are learning. Discuss which features of the original thread helped them start the conversation.",
+      "scope": "The study examined the sampled comments. It did not measure what viewers learned or what they did after watching.",
       "creators": [
         {
           "given": "Boris",
@@ -373,14 +374,14 @@
       "slug": "memes-and-identity-language-teacher-education",
       "short_title": "Memes and language teacher identity",
       "group": "Language education and teaching",
-      "summary": "A study of how preservice language teachers use memes to narrate experiences and express identities as learners and future teachers.",
-      "method": "Discourse and thematic analysis of 777 memes in stories created by 84 preservice teachers from pedagogy and linguistics cohorts.",
+      "summary": "What do future teachers tell us about their choice of profession when they tell their stories through memes? We compared the stories of 84 students in pedagogy and linguistics.",
+      "method": "We analyzed the language, images, and recurring themes in 777 memes that participants composed for the Story by Memes activity.",
       "findings": [
-        "The cohorts express different emphases in learning experiences, teaching aspirations and anxieties.",
-        "Humour and translingual choices reveal aspects of identity that can inform reflective work in teacher education."
+        "Pedagogy students often revisited their experiences as language learners and described teaching as a calling.",
+        "Linguistics students gave more attention to why they learned languages, their worries about teaching, and the practical appeal of teaching as a career."
       ],
-      "use": "Use this paper to inform research on teacher identity or to consider Story by Memes as a reflective narrative activity alongside existing teacher-education practices.",
-      "scope": "The findings are grounded in two cohorts; adapting the activity requires attention to participants and context.",
+      "use": "Invite students to pair a meme about learning a language with one about becoming a teacher. Ask them to explain what the humor conveys and why they chose particular languages for the captions.",
+      "scope": "The comparison concerns two cohorts. The patterns describe their stories and may differ in other teacher education programs.",
       "creators": [
         {
           "given": "Boris",
@@ -414,13 +415,13 @@
       "slug": "catalan-identity-fan-translation",
       "short_title": "Catalan identity and fan translation",
       "group": "Fan translation and gaming",
-      "summary": "A study of how game translation and written community interaction bring language attitudes and Catalan identity into view.",
+      "summary": "When gamers translated English dialogue into Catalan, their arguments over individual expressions revealed different views of what made the language sound Catalan.",
       "method": "Analysis of online multiparty written interaction among 15 Catalan-speaking gamers translating games from English into Catalan.",
       "findings": [
-        "Translation routines and membership tests give rise to discussion of language norms, Spanish–Catalan interference and creative language choices.",
-        "These discussions connect translation decisions with grassroots linguistic activism and identity development."
+        "As they reviewed translation tests from prospective members, gamers debated the influence of Spanish and changes in Catalan language norms.",
+        "Members valued creative expressions they heard as distinctly Catalan. Their choices signaled the kind of Catalan they wanted players to encounter."
       ],
-      "use": "Use the study in research on minoritized languages, language ideology and fan communities, or when examining how translation decisions express cultural and linguistic positions.",
+      "use": "Choose two versions of a line from a game. Ask who might prefer each version and whether their reasoning appeals to a rule, everyday usage, or a sense of belonging.",
       "scope": "A situated qualitative analysis of one community and language pair.",
       "creators": [
         {
@@ -451,13 +452,13 @@
       "slug": "fan-translation-language-education",
       "short_title": "From Foe to Friend: fan translation in education",
       "group": "Language education and teaching",
-      "summary": "A pedagogical chapter exploring how fan translation can become a communicative and creative language-learning activity.",
+      "summary": "How might a language class translate a joke for fans who speak another language? This chapter presents five ways to bring fan translation into the classroom.",
       "method": "A conceptual and practice-oriented chapter presenting five proposals for incorporating fan translation into language education.",
       "findings": [
-        "The proposals connect translation with learner interests, audiences and collaborative problem-solving.",
-        "Bridging activities provide a way to relate informal fan practices to classroom language work."
+        "Learners can choose media they already follow and translate a scene for a new audience. They can also study existing translations as both fans and language learners.",
+        "A joke gives the group a concrete problem to solve. Which details make it funny, and what would another audience need to know?"
       ],
-      "use": "Use the chapter when planning translation projects, discussing the educational role of fan cultures or designing tasks around cultural and linguistic mediation.",
+      "use": "Ask groups to subtitle a short joke twice, once for fans and once for viewers new to the series. Let classmates watch each version and explain what they understood.",
       "scope": "Pedagogical proposals to adapt and evaluate in context.",
       "creators": [
         {
@@ -498,7 +499,7 @@
         "Digital literacy is approached as a dynamic, situated set of discourse practices.",
         "Connections between practices inside and outside classrooms inform ways of approaching digitally mediated communication in L2 education."
       ],
-      "use": "Use this chapter to frame research on digital literacies or to develop teaching that attends to audience, context, multilingual resources and multimodal meaning.",
+      "use": "Ask learners to adapt a Spanish-language message for a different audience and platform. Compare how they change the words, images, and languages they use to make their meaning clear.",
       "scope": "A conceptual and pedagogical chapter, with examples to consider in relation to local teaching contexts.",
       "creators": [
         {
@@ -537,14 +538,14 @@
       "slug": "fan-ludic-efl-writing-reflection",
       "short_title": "Fan and ludic practices for EFL writing and reflection",
       "group": "Language education and teaching",
-      "summary": "A practical chapter introducing Story by Memes as a multimodal writing and reflection activity for advanced language learners and student teachers.",
+      "summary": "Story by Memes is an opening lesson in which future teachers create a video story about learning English and imagining themselves in the classroom.",
       "method": "A practice-oriented activity sequence informed by fan cultures, play and bridging activities.",
       "findings": [
-        "Meme composition makes learners’ interests, language experiences and prospective teacher identities available for discussion.",
-        "The sequence creates opportunities for discourse choices and reflection on writing and digital literacies."
+        "Students draw on familiar images and jokes to tell stories about becoming language learners and teachers.",
+        "Remixing a meme for classmates requires choices about language, images, timing, and what the audience already knows."
       ],
-      "use": "Use the chapter to plan or adapt a meme-based narrative task, connecting composition, presentation and reflective discussion with a course’s language and teacher-education goals.",
-      "scope": "An adaptable pedagogical sequence; outcomes should be evaluated in the setting where it is used.",
+      "use": "Have students introduce themselves with a short sequence of memes. Ask them to explain the reference behind one image and adapt it for someone outside the group.",
+      "scope": "The chapter describes a lesson plan that teachers can adapt to their students and course goals.",
       "creators": [
         {
           "given": "Boris",
@@ -589,10 +590,10 @@
       "summary": "A study of how Catalan teenage gamers present themselves on YouTube through language, images and video-related literacy practices.",
       "method": "Digital ethnography with three teenage gamers, drawing on interviews, screenshots and video analysis through New Literacy Studies.",
       "findings": [
-        "The cases show different degrees of participation and specialisation on YouTube.",
-        "Choices of usernames, images and language reveal varying linguistic and multimodal awareness across Catalan, Spanish and English."
+        "The three gamers differed in how much they participated on YouTube and which roles they developed there.",
+        "Their usernames, profile pictures, and channel backgrounds showed how they combined images with Catalan, Spanish, and English to present themselves."
       ],
-      "use": "Use the chapter in research on youth digital identities and multilingual media practices, or to inform reflection on self-presentation and audience in student video projects.",
+      "use": "Give students a fictional video channel and two possible audiences. Ask them to design a name, profile image, and introduction for each audience, then explain their choices.",
       "scope": "Three situated qualitative cases of teenage gamers.",
       "creators": [
         {
@@ -676,13 +677,14 @@
       "slug": "ai-is-like-fire",
       "short_title": "Language teachers’ attitudes towards AI",
       "group": "Language education and teaching",
-      "summary": "A discourse-analytic study of how language teachers make sense of artificial intelligence through metaphors, evaluative positions and pedagogical expectations.",
-      "method": "Discourse analysis of language teachers’ attitudes towards artificial intelligence.",
+      "summary": "How do language teachers talk about AI when they have to decide whether to use it? In 17 interviews, teachers described threats to fair assessment, uncertainty about how AI works, and ways to use it as an assistant.",
+      "method": "We analyzed the metaphors, keywords, and expressions of judgment teachers used in 17 semi-structured interviews. We then compared how willing teachers were to use AI with how they described their understanding and evaluation of it.",
       "findings": [
-        "The article foregrounds teachers’ interpretations of AI and their implications for language education."
+        "Teachers drew on three images of AI. The terminator threatened academic integrity, the enigma was hard to understand, and the sidekick could help with routine work under a teacher’s supervision.",
+        "Comparing AI acceptance with AI literacy revealed four stances that we called the skeptic, enthusiast, purist, and early explorer."
       ],
-      "use": "Use the paper when examining teacher discourse, pedagogical judgement and the role of AI in language teacher education.",
-      "scope": "Read the publisher’s article for the full analysis, evidence and methodological details.",
+      "use": "Give preservice teachers a student draft and an AI revision. Ask which changes they would keep, how they would check the advice, and what evidence they would need to assess the student’s own contribution.",
+      "scope": "The interviews capture teachers’ accounts at one point in time. Classroom observation would help establish how these views shape teaching decisions.",
       "creators": [
         {
           "given": "Alba",

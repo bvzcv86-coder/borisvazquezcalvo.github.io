@@ -7,6 +7,7 @@ Run this script after updating either file; it never infers a full-text PDF URL.
 """
 import html
 import json
+from site_layout import header_for, FOOTER
 import re
 from pathlib import Path
 from urllib.parse import urlencode
@@ -174,7 +175,8 @@ def page(p, d, definitions, by_id, header, footer):
         read += link(d['publisher_pdf'], 'Open publisher PDF', 'button')
     elif d.get('remote_pdf'):
         read += link(d['remote_pdf'], 'Open repository PDF', 'button')
-    read += link(doi, 'Publisher / DOI', 'text-action')
+    if d.get('pdf') or d.get('repository'):
+        read += link(doi, 'Publisher / DOI', 'text-action')
     preview = ''
     if d.get('pdf'):
         preview = f'''<details class="pdf-preview"><summary>Preview the PDF{(' · '+esc(d['pdf_language'])) if d.get('pdf_language') else ''}</summary>
@@ -183,7 +185,7 @@ def page(p, d, definitions, by_id, header, footer):
         <noscript><p>{link(d['pdf'], 'Open the PDF in your browser')}</p></noscript></details>'''
     access = '<p class="access-note">' + esc(d.get('access_note', '')) + '</p>' if d.get('access_note') else ''
     if d.get('pdf'):
-        access += f'<p class="access-note">Full text: {link(d["pdf_source"], "original source")} · {link(d["license_url"], esc(d["license"]))}. Unchanged copy; credit the authors and original publication.</p>'
+        access += f'<p class="access-note">Full text: {link(d["pdf_source"], "original source")} · {link(d["license_url"], esc(d["license"]))}. Unchanged copy. Please credit the authors and original publication.</p>'
     related = [x for x in definitions if x['id'] != d['id'] and x['group'] == d['group']][:3]
     related_html = ''.join(f'<li>{link(by_id[x["id"]]["page_url"], esc(x["short_title"]))} <span>({by_id[x["id"]]["year"]})</span></li>' for x in related)
     date_note = ''
@@ -197,13 +199,12 @@ def page(p, d, definitions, by_id, header, footer):
 <title>{esc(title)}</title><meta name="description" content="{esc(d['summary'])}" />
 <meta name="author" content="Boris Vázquez-Calvo" />
 <link rel="canonical" href="{url}" /><link rel="icon" href="/favicon.svg?v=1" type="image/svg+xml" />
-<meta name="theme-color" content="#f0f3f9" />
+<meta name="theme-color" content="#faf9f5" />
 <meta property="og:title" content="{esc(title)}" /><meta property="og:description" content="{esc(d['summary'])}" />
 <meta property="og:type" content="article" /><meta property="og:url" content="{url}" />
 <meta property="og:image" content="{SITE}/assets/profile.jpg" /><meta name="twitter:card" content="summary" />
-<link rel="stylesheet" href="/assets/styles/layout-d90be46cfc81.css" />
-<link rel="stylesheet" href="/assets/site.css?v=20261201e1" />
-<link rel="stylesheet" href="/assets/publication-pages.css?v=20261007" />
+<link rel="stylesheet" href="/assets/site.css?v=20261231" />
+<link rel="stylesheet" href="/assets/publication-pages.css?v=20261231" />
 {scholarly_head(p,d,url)}
 </head><body class="research-paper"><a class="skip-link" href="#main-content">Skip to content</a>{header}
 <main id="main-content">
@@ -215,7 +216,7 @@ def page(p, d, definitions, by_id, header, footer):
 <p class="subtitle">{esc(d['summary'])}</p></div></section>
 <div class="container paper-layout">
 <aside class="read-panel" aria-labelledby="read-title"><h2 id="read-title">Read, save and cite</h2>
-<p>Save this paper for reading and citing later.</p><div class="read-actions">{read}</div>
+<div class="read-actions">{read}</div>
 <div class="reference-actions">{link(export+'.ris','Save reference (RIS)','button',True)}{link(export+'.bib','BibTeX','button',True)}</div>
 <p class="reference-help">Use Zotero Connector or Mendeley Web Importer to save this page, or import the RIS file into your reference manager.</p>{access}</aside>
 <article class="paper-content"><section><h2>{'Approach' if d['kind']=='chapter' else 'Study and methods'}</h2><p>{esc(d['method'])}</p></section>
@@ -232,7 +233,7 @@ def page(p, d, definitions, by_id, header, footer):
 <p>{link(GROUPS[d['group']], esc(d['group']))} · {link('/materials/', 'Teaching and open materials')} · {link('/publications/','More publications')}</p></section>
 <p class="verification-note">Publication details and access links checked {d['verified_at']}. {link(d['source'] or doi, 'Source record')}.</p>
 </article></div></main>{footer}
-<script src="/assets/site.js?v=20261201e1" defer></script>
+<script src="/assets/site.js?v=20261231" defer></script>
 <script src="/assets/publication-pages.js?v=20261007" defer></script>
 </body></html>\n'''
 
@@ -240,57 +241,23 @@ def archive_topic_url(topic):
     return '/publications/?' + urlencode({'topic': topic}) + '#all-publications'
 
 
-def publication_menu(definitions, by_id, route):
-    entries = []
-    for d in sorted(definitions, key=lambda d:by_id[d['id']]['year'], reverse=True):
-        p = by_id[d['id']]
-        current = ' aria-current="page"' if p['page_url']==route else ''
-        entries.append(f'<a href="{p["page_url"]}"{current}><span>{esc(d["short_title"])} <span class="pub-nav-year">({p["year"]})</span></span></a>')
-    current = ' aria-current="page"' if route=='/publications/' else ''
-    all_link = f'<a class="pub-nav-all" href="/publications/"{current}>All publications</a>'
-    topics = sorted({t for p in by_id.values() for t in p.get('topics', [])})
-    topic_links = ''.join(f'<a href="{esc(archive_topic_url(topic))}">{esc(topic)}</a>' for topic in topics)
-    topic_group = '<div class="pub-nav-topics" role="group" aria-label="Publications by topic"><p>Browse by topic</p>' + topic_links + '</div>'
-    items = all_link + topic_group + ''.join(entries)
-    desktop = '<details class="nav-item"><summary>Publications</summary><div class="dropdown-menu publications-menu">'+items+'</div></details>'
-    mobile = '<details class="mobile-publications"><summary>Publications</summary><div class="mobile-publication-links">'+items+'</div></details>'
-    return desktop, mobile
-
 def main():
     data = json.loads((ROOT/'publications.json').read_text())
     definitions = json.loads((ROOT/'publication-pages.json').read_text())['publications']
     by_id = {p['scholar_publication_id']:p for p in data['publications']}
-    template = (ROOT/'publications/memes-and-identity-language-teacher-education/index.html').read_text()
-    header = re.search(r'<header>.*?</header>',template,re.S)[0]
-    footer = re.search(r'<footer.*?</footer>',template,re.S)[0]
-    refs = ROOT/'files/references'; refs.mkdir(exist_ok=True)
+    refs = ROOT/'files/references'; refs.mkdir(parents=True,exist_ok=True)
     selected_ris = []; selected_bib = []
     for d in definitions:
         p = by_id[d['id']]
         assert d['creators'] and p['doi'], d['slug']
         route = ROOT/p['page_url'].lstrip('/'); route.mkdir(parents=True,exist_ok=True)
-        (route/'index.html').write_text(page(p,d,definitions,by_id,header,footer))
+        (route/'index.html').write_text(page(p,d,definitions,by_id,header_for(p['page_url']),FOOTER))
         (refs/(d['slug']+'.ris')).write_text(ris(p,d))
         (refs/(d['slug']+'.bib')).write_text(bibtex(p,d))
         if d['selected']:
             selected_ris.append(ris(p,d)); selected_bib.append(bibtex(p,d))
     (refs/'selected-publications.ris').write_text(''.join(selected_ris))
     (refs/'selected-publications.bib').write_text('\n'.join(selected_bib))
-    path = ROOT/'publications/index.html'
-    source = path.read_text()
-    source = re.sub(r'<section id="featured">.*?</section>','',source,flags=re.S)
-    source = re.sub(r'<a class="button primary" href="#featured">.*?</a>\s*','',source)
-    path.write_text(source)
-    for path in ROOT.rglob('*.html'):
-        source = path.read_text()
-        route = '/'+str(path.relative_to(ROOT)).removesuffix('index.html') if path!=ROOT/'index.html' else '/'
-        desktop,mobile = publication_menu(definitions,by_id,route)
-        source = re.sub(r'<details class="nav-item"><summary>Publications</summary>.*?</details>',lambda _:desktop,source,flags=re.S)
-        source = re.sub(r'<details class="mobile-publications">.*?</details>',lambda _:mobile,source,flags=re.S)
-        # Existing mobile menus use a single Publications link.
-        source = re.sub(r'(<div class="mobile-links">.*?)(<a href="/publications/"(?: aria-current="page")?>Publications</a>)',lambda m:m[1]+mobile,source,flags=re.S)
-        source = source.replace('/publications/#featured','/publications/').replace('Read, save and cite selected research','Read, save and cite research')
-        path.write_text(source)
     print(f'Built {len(definitions)} publication pages and {2 * (len(definitions) + 1)} reference files.')
 
 if __name__ == '__main__':

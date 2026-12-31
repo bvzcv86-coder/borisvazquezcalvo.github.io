@@ -1,6 +1,6 @@
 # Boris Vázquez-Calvo’s academic website
 
-The publication archive includes 15 selected works with readable research pages,
+The publication archive includes 17 selected works with readable research pages,
 verified reading links, citation metadata and RIS/BibTeX downloads. Six papers have
 unchanged, licensed PDF copies with optional previews. The recent AI article also
 has reference downloads; its PDF is not hosted while access conditions apply.
@@ -33,16 +33,15 @@ script switches views in place and retains the selected topic in the URL.
 Archive topics are assigned in `publications.json`. Tag a work by its main
 subject and any substantial overlap. Use language teacher education for
 work on teachers’ learning or professional practice, and distinguish informal
-learning from structured teaching. The Publications menu uses the archive’s
-topic labels, and its links open the corresponding filter.
+learning from structured teaching. The homepage highlights link three questions to the relevant papers. The archive supports shareable searches with q, topic and year parameters.
 
 **Language learning, teaching, and digital practices.**
 
 Static HTML website served by GitHub Pages at https://borisvazquezcalvo.com.
 
-The navigation includes Home, Research, Topics, Publications, News, Projects,
-Open Materials, Talks, Teaching and Contact. Native disclosure menus work with
-keyboard and touch, including without JavaScript.
+The six primary links are Research, Publications, Projects, Teaching, Talks & resources and About. The mobile menu uses native details, so it remains accessible without JavaScript. News, CVs, open materials and academic profiles are also in the footer.
+
+Edit section HTML directly. To change the shared header and footer, edit scripts/site_layout.py and run python scripts/site_layout.py. The main stylesheet is assets/site.css. The static OpenAlex ranking text in About and the homepage describes the 2026 edition of Aguillo's dataset, separate from the live citation archive.
 
 ## Publication maintenance
 
