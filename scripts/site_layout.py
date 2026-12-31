@@ -27,7 +27,7 @@ FOOTER = '''<footer id="contact"><div class="container">
   <div class="footer-grid">
     <div><h2>Boris Vázquez-Calvo</h2><p>Ramón y Cajal Researcher in Language Education<br>University of Seville, Spain</p><a class="email" href="mailto:bvazquez1@us.es">bvazquez1@us.es</a></div>
     <div><h3>Academic profiles</h3><a href="https://orcid.org/0000-0001-8574-7848">ORCID</a><a href="https://openalex.org/authors/A5008800939">OpenAlex</a><a href="https://scholar.google.com/citations?user=qcOWEqgAAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.researchgate.net/profile/Boris-Vazquez-Calvo">ResearchGate</a></div>
-    <div><h3>More</h3><a href="/news/">News</a><a href="/materials/">Open materials</a><a href="/files/cv/boris-vazquez-calvo-en.pdf">Academic CV (PDF)</a><a href="/files/cv/boris-vazquez-calvo-es.pdf" lang="es">Currículum en español (PDF)</a></div>
+    <div><h3>More</h3><a href="/news/">News</a><a href="/materials/">Open materials</a><a href="/files/cv/boris-vazquez-calvo-en.pdf?v=20261231-navy">Academic CV (PDF)</a><a href="/files/cv/boris-vazquez-calvo-es.pdf?v=20261231-navy" lang="es">Currículum en español (PDF)</a></div>
   </div>
   <div class="footer-end"><span>© Boris Vázquez-Calvo</span><a href="#main-content">Back to top ↑</a></div>
 </div></footer>'''

@@ -198,12 +198,12 @@ def page(p, d, definitions, by_id, header, footer):
 <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{esc(title)}</title><meta name="description" content="{esc(d['summary'])}" />
 <meta name="author" content="Boris Vázquez-Calvo" />
-<link rel="canonical" href="{url}" /><link rel="icon" href="/favicon.svg?v=1" type="image/svg+xml" />
-<meta name="theme-color" content="#faf9f5" />
+<link rel="canonical" href="{url}" /><link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+<meta name="theme-color" content="#ffffff" />
 <meta property="og:title" content="{esc(title)}" /><meta property="og:description" content="{esc(d['summary'])}" />
 <meta property="og:type" content="article" /><meta property="og:url" content="{url}" />
 <meta property="og:image" content="{SITE}/assets/profile.jpg" /><meta name="twitter:card" content="summary" />
-<link rel="stylesheet" href="/assets/site.css?v=20261231" />
+<link rel="stylesheet" href="/assets/site.css?v=20261231-navy" />
 <link rel="stylesheet" href="/assets/publication-pages.css?v=20261231" />
 {scholarly_head(p,d,url)}
 </head><body class="research-paper"><a class="skip-link" href="#main-content">Skip to content</a>{header}
